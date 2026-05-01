@@ -1,4 +1,4 @@
-```
+```markdown
 # Credit Risk Prediction 🏦
 
 Predict whether a loan applicant will default using machine learning classification models.
